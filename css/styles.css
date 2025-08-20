@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+  }
+  
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+  
+.declaracao {
+    margin-bottom: 20px;
+}
+  
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+}
+  
+.botoes button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-right: 10px;
+}
+  
+.lista ul {
+    list-style-type: none;
+    padding: 0;
+}
+  
+.lista li {
+    cursor: pointer;
+    margin-bottom: 5px;
+}
+
+li {
+    border-radius: 10px;
+}
+  
+#imagem {
+    margin-top: 20px;
+    width: 100%;
+    height: 450px;
+    background-image: url('');
+    background-size: cover;
+    background-position: center;
+} 

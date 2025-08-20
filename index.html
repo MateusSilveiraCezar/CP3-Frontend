@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js"></script>
+  <title>Checkpoint 3</title>
+</head>
+<body>
+
+<div class="container">
+  <h1>Declaração</h1>
+
+  <div class="declaracao">
+    <p id="declaracao-texto"></p>
+    <form id="form-declaracao">
+      <input type="text" id="nome" placeholder="Seu nome">
+      <input type="text" id="cidade" placeholder="Sua cidade">
+      <input type="text" id="profissao" placeholder="Sua profissão">
+      <input type="number" id="idade" placeholder="Sua idade">
+      <input type="text" id="email" placeholder="Seu email">
+      <button type="submit" id="enviar-declaracao">Enviar</button>
+    </form>
+  </div>
+    
+  <div class="botoes">
+    <button onclick="alterarEstilo('classico')">Clássico</button>
+    <button onclick="alterarEstilo('moderno')">Moderno</button>
+    <button onclick="alterarEstilo('esporte')">Esporte</button>
+  </div>
+
+  <div class="lista">
+    <ul>
+        <li><h2>Lista: </h2></li>
+        <li onclick="mudarImagem('ferrari')">Ferrari</li>
+        <li onclick="mudarImagem('mercedes')">Mercedes</li>
+        <li onclick="mudarImagem('lamborghini')">Lamborghini</li>
+        <li onclick="mudarImagem('porsche')">Porsche</li>
+        <li onclick="mudarImagem('bmw')">BMW</li>
+        <li onclick="mudarImagem('audi')">Audi</li>
+        <li onclick="mudarImagem('tesla')">Tesla</li>
+        <li onclick="mudarImagem('jaguar')">Jaguar</li>
+        <li onclick="mudarImagem('land rover')">Land Rover</li>
+        <li onclick="mudarImagem('rolls royce')">Rolls Royce</li>
+    </ul>
+    <div id="imagem"></div>
+  </div>
+
+</div> 
+
+
+</body>
+</html>
